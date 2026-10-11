@@ -522,7 +522,8 @@ from skopt.space import Integer, Categorical
 NUM_ITERATIONS = 750
 
 search_space = [
-    Categorical([5, 10, 20], name="num_sub_counters"),
+    # Use reasonable values for the potential number of sub-counters (i.e. don't bother with 2 and 50)
+    Categorical([4, 5, 10, 20, 25], name="num_sub_counters"),
     Integer(250, 2500, name="stage_1_length"),
     Integer(250, 2500, name="stage_2_length"),
     Integer(50, 500, name="secondary_stage_1_length"),
@@ -1029,10 +1030,11 @@ from sim import estimate_mean
 from skopt import gp_minimize
 from skopt.space import Integer, Categorical
 
-NUM_ITERATIONS = 1000
+NUM_ITERATIONS = 250
 
 search_space = [
-    Categorical([10], name="num_sub_counters"),
+    # Use reasonable values for the potential number of sub-counters (i.e. don't bother with 2 and 50)
+    Categorical([4, 5, 10, 20, 25], name="num_sub_counters"),
     Integer(3, 8, name="stage_0_sub_length"),
     Integer(250, 2500, name="stage_1_length"),
     Integer(250, 2500, name="stage_2_length"),

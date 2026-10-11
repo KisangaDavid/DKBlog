@@ -6,7 +6,6 @@ description: There's a rat on the loose in your 8 house neighborhood, and it's y
 thumbnailUrl: ../../assets/ratRiddleThumbnail.png
 ---
 
-<!-- TODO: move blog styles to a centralized place -->
 <style>
   p {
     margin-bottom: 0em;
