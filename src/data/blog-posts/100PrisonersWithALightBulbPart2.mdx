@@ -1165,7 +1165,7 @@ Plugging these optimized parameters back into the simulation code yields:
 After optimizing their brains out, the prisoners manage to shave off an additional $162$ days off of their expected escape time, bringing the total down to $3{,}458$ days.
 One additional optimization that comes to mind is to vary the lengths and quotas assigned to each sub-stage of stage $0$. 
 The idea here is that earlier substages are more likely than later substages to include prisoners that haven't been counted yet, 
-so they should a little longer and have their corresponding quotas be slightly higher.
+so they should be a little longer and have their corresponding quotas be slightly higher.
 I can't imagine this would lower the prisoners' expected escape time by more than ~$25$ days though, so I'll leave that exploration for another day (or to you, an inquisitive reader!)
 
 ## Conclusion:
@@ -1177,11 +1177,11 @@ also make sure to check out my interactive puzzle site [TheRiddleMan.com](https:
 
 <div class="table-scroll">
 
-| Solution Name | Closed-form Runtime Expression | Expected Runtime | 
+| Solution Name | Expected Runtime for X Prisoners (in days) | Expected Runtime for $100$ Prisoners (in days)| 
 | ---| --- | --- | 
-| Lucky Chunks | $100^{101}/100!$ | $1.07 \cdot 10^{44}$ | 
-| One Counting Prisoner | $1 + 100H_{99} + 9{,}900$ | $10{,}419$ | 
-| Staged Counter Selection | $10{,}100 + 100\left(H_{99} - 1.01 - \frac{101}{100}\sum_{j=2}^{99}\left(\frac{100!}{(100^j)(100-j)!}\right) \right)$ | $9{,}385$ |
+| Lucky Chunks | $X^{X+1}/X!$ | $1.07 \cdot 10^{44}$ | 
+| One Counting Prisoner | $1 + X^2-X+XH_{X-1}$ | $10{,}419$ | 
+| Staged Counter Selection | $\sum_{j=1}^{X}\frac{jX!}{X^j(X-j)!}\left(H_{X-j}-j+X+1\right)$ | $9{,}385$ |
 | Multiple Counters | N/A | $3{,}620$ |
 | Multiple Counters with Staged Counter Selection | N/A | $3{,}458$ | 
 
